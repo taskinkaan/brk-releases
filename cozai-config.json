@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "updated_at": "2026-06-10",
+  "flags": {
+    "disable_solving": false
+  },
+  "selectors": {},
+  "rules": {}
+}
